@@ -1,0 +1,50 @@
+  body{
+            font-family: Arial, sans-serif;
+            margin: 0;
+
+        }
+        header, footer, nav, article, aside, section{
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        header, footer, nav{
+            background-color: orange;
+        }
+        article{
+            background-color: aqua;
+            flex:3;
+        }
+        aside{
+            background-color: rgb(239, 227, 227);
+            flex:1;
+        }
+        section{
+            background-color: aliceblue;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            
+        }
+        /* Layout setup */
+        .content{
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+           
+        }
+        nav{
+            display: flex;
+            justify-content: space-around;
+        }
+        nav a{
+
+            background-color: white;
+            padding: 10px ;
+            border-radius: 5px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+        footer{
+            text-align: center;
+        }
